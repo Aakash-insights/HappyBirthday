@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Our Beautiful Memories ✨</title>
+    <title>Happy Birthday Mehek ✨</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;400;500;600&display=swap');
 
@@ -17,11 +17,11 @@
         body {
             min-height: 100vh;
             background: linear-gradient(135deg,
-                    #ffd1dc 0%,
-                    #e6e6fa 25%,
+                    #fff9e6 0%,
+                    #e6f3ff 25%,
                     #ffefd5 50%,
-                    #e6e6fa 75%,
-                    #ffd1dc 100%);
+                    #e6f3ff 75%,
+                    #fff9e6 100%);
             background-size: 400% 400%;
             animation: gradientFlow 15s ease infinite;
             font-family: 'Quicksand', sans-serif;
@@ -118,7 +118,7 @@
         .heart {
             position: absolute;
             font-size: 1.5rem;
-            color: rgba(255, 105, 180, 0.6);
+            color: rgba(255, 179, 0, 0.6);
             animation: floatHeart var(--float-duration, 6s) ease-in-out infinite;
             animation-delay: var(--delay, 0s);
         }
@@ -144,7 +144,7 @@
         .welcome h1 {
             font-family: 'Dancing Script', cursive;
             font-size: 4rem;
-            color: #ff69b4;
+            color: #FFB300;
             text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
             animation: fadeInScale 2s ease;
         }
@@ -202,11 +202,43 @@
 
         .memory-img {
             width: 100%;
-            height: 250px;
-            object-fit: cover;
+            height: 280px;
+            object-fit: contain;
+            background: #fffdf0;
             border-radius: 15px;
             margin-bottom: 1rem;
             transition: transform 0.5s ease;
+            cursor: pointer;
+        }
+
+        /* Lightbox */
+        .lightbox-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.85);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+        .lightbox-overlay.open {
+            display: flex;
+        }
+        .lightbox-overlay img {
+            max-width: 90vw;
+            max-height: 90vh;
+            border-radius: 12px;
+            box-shadow: 0 0 40px rgba(255,179,0,0.4);
+        }
+        .lightbox-close {
+            position: absolute;
+            top: 1.2rem;
+            right: 1.5rem;
+            font-size: 2.5rem;
+            color: #FFB300;
+            cursor: pointer;
+            line-height: 1;
+            user-select: none;
         }
 
         .memory-card:hover .memory-img {
@@ -215,7 +247,7 @@
 
         .memory-date {
             font-family: 'Dancing Script', cursive;
-            color: #ff69b4;
+            color: #FFB300;
             font-size: 1.3rem;
             margin-bottom: 0.5rem;
         }
@@ -240,7 +272,7 @@
         .final-message h2 {
             font-family: 'Dancing Script', cursive;
             font-size: 3rem;
-            color: #ff69b4;
+            color: #FFB300;
             margin-bottom: 2rem;
             animation: heartbeat 2s infinite;
         }
@@ -268,20 +300,20 @@
             display: inline-block;
             padding: 1rem 2rem;
             font-size: 1.2rem;
-            background: linear-gradient(45deg, #ff69b4, #da70d6);
+            background: linear-gradient(45deg, #FFB300, #FF8F00);
             color: white;
             border: none;
             border-radius: 50px;
             cursor: pointer;
             text-decoration: none;
             transition: all 0.3s ease;
-            box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+            box-shadow: 0 5px 15px rgba(255, 179, 0, 0.4);
             animation: float 3s infinite ease-in-out;
         }
 
         .goodbye-btn:hover {
             transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.6);
+            box-shadow: 0 8px 20px rgba(255, 179, 0, 0.6);
         }
 
         @keyframes float {
@@ -338,7 +370,7 @@
         }
 
         ::-webkit-scrollbar-thumb {
-            background: linear-gradient(45deg, #ff69b4, #da70d6);
+            background: linear-gradient(45deg, #FFB300, #FF8F00);
             border-radius: 6px;
         }
 
@@ -363,16 +395,16 @@
     <div class="magic-sparkles"></div>
     <div class="floating-hearts">
         <!-- Hearts will be generated via CSS -->
-        <div class="heart" style="--float-duration: 6s; --delay: 0s; --translate-x: 20px;">💝</div>
-        <div class="heart" style="--float-duration: 8s; --delay: 1s; --translate-x: -30px;">💖</div>
-        <div class="heart" style="--float-duration: 7s; --delay: 2s; --translate-x: 40px;">💗</div>
-        <div class="heart" style="--float-duration: 9s; --delay: 3s; --translate-x: -20px;">💓</div>
-        <div class="heart" style="--float-duration: 5s; --delay: 4s; --translate-x: 30px;">💕</div>
+        <div class="heart" style="--float-duration: 6s; --delay: 0s; --translate-x: 20px;">💛</div>
+        <div class="heart" style="--float-duration: 8s; --delay: 1s; --translate-x: -30px;">💛</div>
+        <div class="heart" style="--float-duration: 7s; --delay: 2s; --translate-x: 40px;">💛</div>
+        <div class="heart" style="--float-duration: 9s; --delay: 3s; --translate-x: -20px;">💛</div>
+        <div class="heart" style="--float-duration: 5s; --delay: 4s; --translate-x: 30px;">💛</div>
     </div>
 
     <section class="welcome">
-        <h1>Our Beautiful Moments Together</h1>
-        <p>Every moment spent with you has been magical. Let's cherish these precious memories ...</p>
+        <h1>Happy Birthday, Beautiful Soul ✨</h1>
+        <p>You're one of those rare people who lights up every room just by walking in. Here's a little something to celebrate the incredible person you are! 🌸</p>
     </section>
 
     <div class="memory-container">
@@ -397,13 +429,34 @@
     </div>
 
     <section class="final-message">
-        <h2>Thank You for the Memories</h2>
-        <p>Every laugh, every chat, and every moment we’ve shared has been truly special.💫<br>
-            I’m so grateful for the bond we have, and for the positivity you always bring into my life.<br>
-            On your birthday, I just wish for endless happiness, love, and success to come your way.🌸</p>
-        <p>You deserve all the joy in the world—keep shining and spreading your beautiful energy.✨</p>
-        <a href="#" class="goodbye-btn">Until We Meet Again 💝</a>
+        <h2>Here’s to You, Mehek! 🎉</h2>
+        <p>Every laugh, every chat, every inside joke — all of it is something I genuinely treasure.💫<br>
+            You are such a genuinely good friend and an even better person.<br>
+            On your birthday, I wish you all the happiness, success, and good things you so truly deserve! 🌸</p>
+        <p>Keep being exactly who you are — the world is so much better with you in it.✨</p>
+        <a href="#" class="goodbye-btn">Happy Birthday, Mehek! 💝</a>
     </section>
+    <!-- Lightbox -->
+    <div class="lightbox-overlay" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">✕</span>
+        <img id="lightboxImg" src="" alt="">
+    </div>
+
+    <script>
+        const overlay = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightboxImg');
+        document.querySelectorAll('.memory-img').forEach(img => {
+            img.addEventListener('click', () => {
+                lbImg.src = img.src;
+                overlay.classList.add('open');
+            });
+        });
+        overlay.addEventListener('click', e => {
+            if (e.target === overlay || e.target.id === 'lightboxClose') {
+                overlay.classList.remove('open');
+            }
+        });
+    </script>
 </body>
 
 </html>
